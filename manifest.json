@@ -1,0 +1,17 @@
+{
+  "name": "おさいふわんこ",
+  "short_name": "おさいふわんこ",
+  "description": "かわいい犬と一緒に予算管理",
+  "start_url": "/osaifu-wanko/",
+  "display": "standalone",
+  "background_color": "#f5f0ff",
+  "theme_color": "#c084fc",
+  "icons": [
+    {
+      "src": "/osaifu-wanko/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
